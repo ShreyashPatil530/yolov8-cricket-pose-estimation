@@ -54,3 +54,4 @@ I focus on three key biomechanical metrics for a cricket shot:
 ## Output Files
 - `output_analysis.mp4`: Video with skeleton overlay and real-time metric Display.
 - `keypoints_data.csv`: Frame-wise keypoint coordinates and calculated metrics.
+# yolov8-cricket-pose-estimation
